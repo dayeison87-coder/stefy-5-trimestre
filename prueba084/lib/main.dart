@@ -22,9 +22,9 @@ class MiAppEjercicios extends StatelessWidget {
 }
 
 
-// ==========================================
+
 // EJERCICIO 1: CONTADOR DE ASISTENCIA
-// ==========================================
+
 class AsistenciaScreen extends StatefulWidget {
   const AsistenciaScreen({super.key});
 
@@ -94,9 +94,9 @@ class _AsistenciaScreenState extends State<AsistenciaScreen> {
   }
 }
 
-// ==========================================
+
 // EJERCICIO 2: SELECTOR DE COLOR DE FONDO
-// ==========================================
+
 class SelectorColorScreen extends StatefulWidget {
   const SelectorColorScreen({super.key});
 
@@ -163,9 +163,9 @@ class _SelectorColorScreenState extends State<SelectorColorScreen> {
   }
 }
 
-// ==========================================
+
 // EJERCICIO 3: REGISTRO RÁPIDO DE TAREAS
-// ==========================================
+
 class ListaTareasScreen extends StatefulWidget {
   const ListaTareasScreen({super.key});
 
@@ -243,9 +243,9 @@ class _ListaTareasScreenState extends State<ListaTareasScreen> {
   }
 }
 
-// ==========================================
+
 // EJERCICIO 4: SIMULADOR DE TEMPERATURA
-// ==========================================
+
 class TemperaturaScreen extends StatefulWidget {
   const TemperaturaScreen({super.key});
 
@@ -315,9 +315,9 @@ class _TemperaturaScreenState extends State<TemperaturaScreen> {
   }
 }
 
-// ==========================================
+
 // EJERCICIO 5: CATÁLOGO DE PELÍCULAS FAVORITAS
-// ==========================================
+
 class CatalogoPeliculasScreen extends StatefulWidget {
   const CatalogoPeliculasScreen({super.key});
 
